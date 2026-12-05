@@ -1,0 +1,129 @@
+{
+ "schema": 4,
+ "generated_at": "2026-12-05T12:45:39Z",
+ "last_run": "2026-12-05T13:45:35",
+ "first_day": "2026-10-02",
+ "server_version": "0.25.0",
+ "last_change": "2026-12-05",
+ "raw_size": 75264000,
+ "files": {
+  "ponk-mobile.sqlite.xz": {
+   "size": 9408044,
+   "sha256": "624be62813d37fc7e84f607e36c533342fee117db5ad0c2b919ae2e757cf614f"
+  },
+  "ponk-mobile.sqlite.deflate": {
+   "size": 16104726,
+   "sha256": "b01e9f69e5dfd62698fb886b736133782eff8a49382ccd9a3688a8ff71de3bc3"
+  }
+ },
+ "products": 97660,
+ "price_history": 103223,
+ "stock": 395267,
+ "product_attrs": 471454,
+ "restock": 16965,
+ "store_map_labels": 444,
+ "vocab": 24293,
+ "banners": 35,
+ "extras": 92119,
+ "platforms": 1139,
+ "top_drops": [
+  {
+   "sku": "14536460",
+   "name": "Resopal Hrana k pracovn\u00ed desce",
+   "price": 149.0,
+   "prev": 299.0,
+   "pct": 50.2,
+   "image": "/1/7/172900_p_img.webp"
+  },
+  {
+   "sku": "20822381",
+   "name": "Resopal Hrana k pracovn\u00ed desce",
+   "price": 149.0,
+   "prev": 299.0,
+   "pct": 50.2,
+   "image": "/1/7/172905_p_img.webp"
+  },
+  {
+   "sku": "27289215",
+   "name": "Resopal Hrana k pracovn\u00ed desce",
+   "price": 149.0,
+   "prev": 299.0,
+   "pct": 50.2,
+   "image": "/2/1/217281_p_img.webp"
+  },
+  {
+   "sku": "14530088",
+   "name": "Resopal Hrana k pracovn\u00ed desce",
+   "price": 149.0,
+   "prev": 299.0,
+   "pct": 50.2,
+   "image": "/1/7/172898_p_img.webp"
+  },
+  {
+   "sku": "27279447",
+   "name": "Resopal Premium Ukon\u010dovac\u00ed li\u0161ta n\u00e1st\u011bnn\u00e1",
+   "price": 109.0,
+   "prev": 219.0,
+   "pct": 50.2,
+   "image": "/2/2/223376_p_img.webp"
+  },
+  {
+   "sku": "20830375",
+   "name": "Resopal Hrana k pracovn\u00ed desce",
+   "price": 149.0,
+   "prev": 299.0,
+   "pct": 50.2,
+   "image": "/1/7/172880_p_img.webp"
+  }
+ ],
+ "top_deals": [
+  {
+   "sku": "21607882",
+   "name": "Black+Decker N\u00e1hradn\u00ed n\u016f\u017e A6307",
+   "price": 259.0,
+   "prev": null,
+   "pct": 95,
+   "image": "/8/0/80381_p_img.webp"
+  },
+  {
+   "sku": "30244160",
+   "name": "Kalviva Soma Dve\u0159n\u00ed kov\u00e1n\u00ed",
+   "price": 190.00000000000003,
+   "prev": null,
+   "pct": 76,
+   "image": "/2/7/279858_p_img.webp"
+  },
+  {
+   "sku": "30280924",
+   "name": "Kalviva Volvo Dve\u0159n\u00ed kov\u00e1n\u00ed",
+   "price": 190.00000000000003,
+   "prev": null,
+   "pct": 76,
+   "image": "/2/7/279841_p_img.webp"
+  },
+  {
+   "sku": "27096150",
+   "name": "Obklad Polaris Dark",
+   "price": 148.5,
+   "prev": null,
+   "pct": 75,
+   "image": "/1/3/139123_p_img.webp"
+  },
+  {
+   "sku": "27097719",
+   "name": "Obklad Polaris Light",
+   "price": 148.5,
+   "prev": null,
+   "pct": 75,
+   "image": "/1/3/139133_p_img.webp"
+  },
+  {
+   "sku": "27092583",
+   "name": "Obklad Polaris Hexagon Mix",
+   "price": 148.5,
+   "prev": null,
+   "pct": 75,
+   "image": "/1/3/139134_p_img.webp"
+  }
+ ]
+}
