@@ -1,0 +1,105 @@
+{
+ "schema": 4,
+ "generated_at": "2026-12-26T10:48:54Z",
+ "last_run": "2026-12-26T11:48:51",
+ "first_day": "2026-10-02",
+ "server_version": "0.25.0",
+ "last_change": "2026-12-23",
+ "raw_size": 75534336,
+ "files": {
+  "ponk-mobile.sqlite.xz": {
+   "size": 9462052,
+   "sha256": "c19e90c5bc97a39fac797bc157ff27c02eadf12b8aa7c53981fb0eb5bd2f5677"
+  },
+  "ponk-mobile.sqlite.deflate": {
+   "size": 16199594,
+   "sha256": "4de3c8374993a5f016b61e799c6eced7e030ab32c92122a1ceb891db6718918c"
+  }
+ },
+ "products": 98224,
+ "price_history": 104828,
+ "stock": 393044,
+ "product_attrs": 475930,
+ "restock": 10444,
+ "store_map_labels": 444,
+ "vocab": 24367,
+ "banners": 36,
+ "extras": 92686,
+ "platforms": 1140,
+ "top_drops": [
+  {
+   "sku": "13031557",
+   "name": "Hansgrohe Isiflex Sprchov\u00e1 hadice",
+   "price": 455.0,
+   "prev": 529.0,
+   "pct": 14.0,
+   "image": "/1/1/119783_p_img.webp"
+  },
+  {
+   "sku": "27240984",
+   "name": "Bosch Professional Aku r\u00e1zov\u00fd utahov\u00e1k GDX 18V-200 C",
+   "price": 4190.0,
+   "prev": 4590.0,
+   "pct": 8.7,
+   "image": "/1/9/198592_p_img.webp"
+  },
+  {
+   "sku": "30535749",
+   "name": "Bosch Professional Aku vrtac\u00ed \u0161roubov\u00e1k GSR 185-LI",
+   "price": 3100.0,
+   "prev": 3250.0,
+   "pct": 4.6,
+   "image": "/2/6/268612_p_img.webp"
+  }
+ ],
+ "top_deals": [
+  {
+   "sku": "21607882",
+   "name": "Black+Decker N\u00e1hradn\u00ed n\u016f\u017e A6307",
+   "price": 259.0,
+   "prev": null,
+   "pct": 95,
+   "image": "/8/0/80381_p_img.webp"
+  },
+  {
+   "sku": "30244160",
+   "name": "Kalviva Soma Dve\u0159n\u00ed kov\u00e1n\u00ed",
+   "price": 190.00000000000003,
+   "prev": null,
+   "pct": 76,
+   "image": "/2/7/279858_p_img.webp"
+  },
+  {
+   "sku": "30280924",
+   "name": "Kalviva Volvo Dve\u0159n\u00ed kov\u00e1n\u00ed",
+   "price": 190.00000000000003,
+   "prev": null,
+   "pct": 76,
+   "image": "/2/7/279841_p_img.webp"
+  },
+  {
+   "sku": "27096150",
+   "name": "Obklad Polaris Dark",
+   "price": 148.5,
+   "prev": null,
+   "pct": 75,
+   "image": "/1/3/139123_p_img.webp"
+  },
+  {
+   "sku": "27097719",
+   "name": "Obklad Polaris Light",
+   "price": 148.5,
+   "prev": null,
+   "pct": 75,
+   "image": "/1/3/139133_p_img.webp"
+  },
+  {
+   "sku": "27092583",
+   "name": "Obklad Polaris Hexagon Mix",
+   "price": 148.5,
+   "prev": null,
+   "pct": 75,
+   "image": "/1/3/139134_p_img.webp"
+  }
+ ]
+}
