@@ -1,0 +1,129 @@
+{
+ "schema": 4,
+ "generated_at": "2027-01-02T11:10:02Z",
+ "last_run": "2027-01-02T12:09:56",
+ "first_day": "2026-10-02",
+ "server_version": "0.25.0",
+ "last_change": "2027-01-02",
+ "raw_size": 75309056,
+ "files": {
+  "ponk-mobile.sqlite.xz": {
+   "size": 9453428,
+   "sha256": "052e5f9325d7f4aac7e6dffb6de33b8f14c297e9827ddc0c56b9b270e09a1ba6"
+  },
+  "ponk-mobile.sqlite.deflate": {
+   "size": 16149495,
+   "sha256": "fab6a09ecc2f9a01dbac9cf7314bc9eb512d925fb70bd2b2b62775c3a9cdd0bf"
+  }
+ },
+ "products": 98235,
+ "price_history": 105138,
+ "stock": 387454,
+ "product_attrs": 476029,
+ "restock": 5413,
+ "store_map_labels": 444,
+ "vocab": 24367,
+ "banners": 36,
+ "extras": 92686,
+ "platforms": 1140,
+ "top_drops": [
+  {
+   "sku": "25438367",
+   "name": "LEDVANCE STYLE WALL Venkovn\u00ed LED sv\u00edtidlo se senzorem",
+   "price": 1790.0,
+   "prev": 3390.0,
+   "pct": 47.2,
+   "image": "/2/2/221624_p_img.webp"
+  },
+  {
+   "sku": "27604818",
+   "name": "Philips HUE IMPRESS Venkovn\u00ed LED sv\u00edtidlo",
+   "price": 3490.0,
+   "prev": 5190.0,
+   "pct": 32.8,
+   "image": "/1/2/123362_p_img.webp"
+  },
+  {
+   "sku": "31557649",
+   "name": "BAUHAUS Sol\u00e1rn\u00ed LED sv\u00edtidlo Basket",
+   "price": 799.0,
+   "prev": 1150.0,
+   "pct": 30.5,
+   "image": "/4/9/497356_p_img.webp"
+  },
+  {
+   "sku": "31192086",
+   "name": "Philips HUE Venkovn\u00ed LED sv\u00edtidlo",
+   "price": 3990.0,
+   "prev": 5390.0,
+   "pct": 26.0,
+   "image": "/4/3/432786_p_img.webp"
+  },
+  {
+   "sku": "26579296",
+   "name": "Philips HUE IMPRESS Venkovn\u00ed LED sv\u00edtidlo",
+   "price": 3590.0000000000005,
+   "prev": 4750.0,
+   "pct": 24.4,
+   "image": "/2/3/238489_p_img.webp"
+  },
+  {
+   "sku": "26601463",
+   "name": "Philips HUE IMPRESS Venkovn\u00ed LED sv\u00edtidlo",
+   "price": 4190.0,
+   "prev": 5490.0,
+   "pct": 23.7,
+   "image": "/2/3/238501_p_img.webp"
+  }
+ ],
+ "top_deals": [
+  {
+   "sku": "21607882",
+   "name": "Black+Decker N\u00e1hradn\u00ed n\u016f\u017e A6307",
+   "price": 259.0,
+   "prev": null,
+   "pct": 95,
+   "image": "/8/0/80381_p_img.webp"
+  },
+  {
+   "sku": "30244160",
+   "name": "Kalviva Soma Dve\u0159n\u00ed kov\u00e1n\u00ed",
+   "price": 190.00000000000003,
+   "prev": null,
+   "pct": 76,
+   "image": "/2/7/279858_p_img.webp"
+  },
+  {
+   "sku": "30280924",
+   "name": "Kalviva Volvo Dve\u0159n\u00ed kov\u00e1n\u00ed",
+   "price": 190.00000000000003,
+   "prev": null,
+   "pct": 76,
+   "image": "/2/7/279841_p_img.webp"
+  },
+  {
+   "sku": "27096150",
+   "name": "Obklad Polaris Dark",
+   "price": 148.5,
+   "prev": null,
+   "pct": 75,
+   "image": "/1/3/139123_p_img.webp"
+  },
+  {
+   "sku": "27097719",
+   "name": "Obklad Polaris Light",
+   "price": 148.5,
+   "prev": null,
+   "pct": 75,
+   "image": "/1/3/139133_p_img.webp"
+  },
+  {
+   "sku": "27092583",
+   "name": "Obklad Polaris Hexagon Mix",
+   "price": 148.5,
+   "prev": null,
+   "pct": 75,
+   "image": "/1/3/139134_p_img.webp"
+  }
+ ]
+}
